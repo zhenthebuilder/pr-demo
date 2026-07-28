@@ -3,7 +3,7 @@ function capitalize(s) {
 }
 
 function reverse(s) {
-  return s.split('').reverse().join('')
+  return [...s].reverse().join('')
 }
 
 module.exports = { capitalize, reverse }
